@@ -1,1 +1,4 @@
-Welcome to the spring-team-a wiki!
+데이터베이스 정보
+IP : 220.70.33.29
+사용자 : whdtud
+암호 : 01234567
